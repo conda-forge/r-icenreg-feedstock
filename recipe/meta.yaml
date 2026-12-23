@@ -3,7 +3,7 @@
 
 package:
   name: r-icenreg
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c162985b3dde8676b5d3f0b9d3dd595ed5756dc2b82eee95c981d901f1eed0f2
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
